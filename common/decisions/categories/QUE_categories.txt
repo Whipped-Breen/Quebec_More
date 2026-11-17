@@ -10,3 +10,15 @@ form_cabotia_category = {
 		}
 	}
 }
+form_northland_category = {
+
+	icon = generic_formable_nations
+
+	allowed = {
+		OR = {
+			original_tag = ICE
+			original_tag = GRN
+			original_tag = NAL
+		}
+	}
+}

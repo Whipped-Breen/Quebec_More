@@ -1682,8 +1682,14 @@
 		search_filters = { FOCUS_FILTER_MANPOWER }
 
 		completion_reward = {
-			468 = { remove_dynamic_modifier = { modifier = CAN_conscription_crisis } }
-			466 = { remove_dynamic_modifier = { modifier = CAN_conscription_crisis } }
+			every_state = {
+				limit = {
+					is_core_of = QUE
+				}
+				remove_dynamic_modifier = {
+					modifier = CAN_conscription_crisis
+				}
+			}
 			custom_effect_tooltip = "CAN_ANGERED_WORKERS"
 			
 			# Opens up the MTTH events tfv_canada.50 - tfv_canada.53
@@ -1719,8 +1725,17 @@
 		search_filters = { FOCUS_FILTER_MANPOWER }
 
 		completion_reward = {
-			468 = { remove_dynamic_modifier = { modifier = CAN_conscription_crisis } add_dynamic_modifier = { modifier = CAN_conscription_crisis_mended } }
-			466 = { remove_dynamic_modifier = { modifier = CAN_conscription_crisis } add_dynamic_modifier = { modifier = CAN_conscription_crisis_mended } }
+			every_state = {
+				limit = {
+					is_core_of = QUE
+				}
+				remove_dynamic_modifier = {
+					modifier = CAN_conscription_crisis
+				}
+				add_dynamic_modifier = {
+					modifier = CAN_conscription_crisis_mended
+				}
+			}
 		}
 	}
 

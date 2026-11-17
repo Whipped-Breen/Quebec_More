@@ -9,7 +9,7 @@ CAN_conscription_crisis = {
 		}
 	}
 
-	icon = GFX_modifiers_sabotaged_resource
+	icon = GFX_modifiers_conscription_exemptions_granted
 	
 	recruitable_population_factor = -0.95
 }
@@ -24,7 +24,7 @@ CAN_conscription_crisis_mended = {
 		}
 	}
 
-	icon = GFX_modifiers_sabotaged_resource
+	icon = GFX_modifiers_conscription_exemptions_granted
 	
 	recruitable_population_factor = -0.31
 }

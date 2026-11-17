@@ -76,19 +76,3 @@ NNG = {
 	}
 	callsigns = { }
 }
-GRL = {
-	male = {
-		names = {
-			Aage Astrathur Baldur Björn Dagbjartur Eggthor Freyr Hjörtur Lórens Oddleifur Sturlaugr Vagn Ögrim
-		}
-	}
-	female = {
-		names = {
-			Árný Arnfrithur Bjarnhildur Boghildur Dómhildur Drótt Freydís Gunnrún Rafney
-		}
-	}
-	surnames = {
-		Thorarensen Blöndal Aagesson Astrathursson Baldursson Björnsson Eggthorsson Hjörtursson Oddleifsson Vagnsson
-	}
-	callsigns = { }
-}
